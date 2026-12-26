@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>Accessible Photo Gallery</h1>
+
+    <div id="image" role="status" aria-live="polite">
+      Hover over or focus on an image.
+    </div>
+
+    <div class="gallery" aria-label="Photo gallery">
+      <img src="images/forest.svg"
+           alt="Green forest with mountains in the distance"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img src="images/lake.svg"
+           alt="Clear blue lake between rocky mountains"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img src="images/canyon.svg"
+           alt="Warm orange canyon beneath a blue sky"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img src="images/desert.svg"
+           alt="Golden desert dunes under a sunset sky"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img src="images/ocean.svg"
+           alt="Blue ocean waves beside a sandy beach"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img src="images/city.svg"
+           alt="Modern city skyline glowing at night"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
